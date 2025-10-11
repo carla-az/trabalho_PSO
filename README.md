@@ -1,16 +1,13 @@
-## Hi there 👋
+## Dataset 📂
 
-<!--
-**suruthi-m/Suruthi-M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Name:** Drugs, Side Effects and Medical Condition  
+**Source:** [Kaggle](https://www.kaggle.com/datasets/jithinanievarghese/drugs-side-effects-and-medical-condition)  
 
-Here are some ideas to get you started:
+### 📥 Download Instructions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+To download the dataset:
+
+```bash
+kaggle datasets download -d jithinanievarghese/drugs-side-effects-and-medical-condition
+unzip drugs-side-effects-and-medical-condition.zip -d data/
+
