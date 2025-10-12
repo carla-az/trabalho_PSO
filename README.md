@@ -1,6 +1,6 @@
-**Hybrid PSO–EAVOA for Multi-Criteria Drug Selection Optimization**
+**A Hybrid PSO-AVOA Framework for Patient-Reported Drug Prioritization with Enhanced Exploration & Exploitation**
 
-This repository contains the full implementation of the Hybrid Particle Swarm Optimization – Enhanced African Vulture Optimization Algorithm (PSO–EAVOA) framework proposed in the manuscript “Hybrid PSO–EAVOA for Multi-Criteria Drug Selection Optimization” submitted to Frontiers in Digital Health.
+This repository contains the full implementation of the Hybrid Particle Swarm Optimization – Enhanced African Vulture Optimization Algorithm (PSO–EAVOA) framework proposed in the manuscript “A Hybrid PSO-AVOA Framework for Patient-Reported Drug Prioritization with Enhanced Exploration & Exploitation”.
 
 The project integrates optimization, data preprocessing, and sensitivity analysis modules to reproduce all experiments and results reported in the paper.
 
