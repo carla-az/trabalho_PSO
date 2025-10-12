@@ -1,0 +1,31 @@
+# Core scientific and data libraries
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+scipy==1.13.1
+
+# Visualization and plotting
+matplotlib==3.9.1
+seaborn==0.13.2
+
+# Sensitivity and statistical analysis
+SALib==1.5.0
+statsmodels==0.14.2
+
+# Natural language preprocessing (for side-effect text)
+nltk==3.9.1
+textblob==0.18.0
+
+# Utility tools
+tqdm==4.66.5
+joblib==1.4.2
+pyyaml==6.0.2
+
+# Optional (used if you run notebooks)
+jupyter==1.1.1
+Instructions to use:
+
+Save this as requirements.txt in the root of your repository (next to README.md).
+
+To install all dependencies, run:
+pip install -r requirements.txt
