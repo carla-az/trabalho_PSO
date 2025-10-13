@@ -135,6 +135,3 @@ df = pd.read_csv('data/your_csv_filename.csv')
 
 This repository provides full transparency and reproducibility of the experiments described in Section 4 of the manuscript.
 
-**License**
-
-This project is released under the MIT License, permitting academic and non-commercial reuse with proper citation.
